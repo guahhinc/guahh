@@ -5,1470 +5,225 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Primary Meta Tags -->
-    <title>Guahh | Australian Sports Technology Company</title>
-    <meta name="title" content="Guahh | Australian Sports Technology Company | Coachbuddy & FALCON3">
+    <title>Guahh | Australian Technology Company</title>
+    <meta name="title" content="Guahh | Australian Technology Company">
     <meta name="description"
-        content="Guahh is an Australian sports technology company creating innovative digital experiences. Manage your sports team with Coachbuddy, our AI coaching assistant, or explore FALCON3.">
-    <meta name="keywords"
-        content="Guahh, Australian technology company, Coachbuddy, AI sports coaching, substitution manager, player data tracking, FALCON3, computer vision, sports analytics, tech company Australia">
-    <meta name="author" content="Guahh Inc.">
+        content="Guahh is an Australian technology company building DuckNet, a platform for playing, creating and connecting.">
+    <meta name="author" content="Guahh">
     <meta name="robots" content="index, follow">
 
-    <!-- Canonical URL -->
     <link rel="canonical" href="https://guahh.net/">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://guahh.net/">
-    <meta property="og:title" content="Guahh | Australian Sports Technology Company">
+    <meta property="og:title" content="Guahh | Australian Technology Company">
     <meta property="og:description"
-        content="Guahh is an Australian sports technology company creating innovative digital experiences like Coachbuddy and FALCON3.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
+        content="Guahh is an Australian technology company building DuckNet, a platform for playing, creating and connecting.">
+    <meta property="og:image"
+        content="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://guahh.net/">
-    <meta property="twitter:title" content="Guahh | Australian Sports Technology Company">
-    <meta property="twitter:description"
-        content="Guahh is an Australian sports technology company creating innovative digital experiences like Coachbuddy and FALCON3.">
-    <meta property="twitter:image" content="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Guahh | Australian Technology Company">
+    <meta name="twitter:description"
+        content="Guahh is an Australian technology company building DuckNet, a platform for playing, creating and connecting.">
+    <meta name="twitter:image"
+        content="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
 
-    <!-- Favicon & Fonts -->
-    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
+    <link rel="icon" type="image/png"
+        href="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap"
         rel="stylesheet">
-
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Guahh",
-      "url": "https://guahh.net/",
-      "logo": "https://raw.githubusercontent.com/guahhinc/guahh/main/guahh_favicon.png",
-      "foundingLocation": {
-        "@type": "Place",
-        "name": "Australia"
-      },
-      "description": "Australian Sports Technology Company Developing Digital Experiences And Apps."
-    }
-    </script>
 
     <style>
         :root {
-            --bg-color: #ffffff;
-            --text-color: #1d1d1f;
-            --accent-color: #0071e3;
-            --accent-hover: #0077ed;
-            --glass-bg: rgba(240, 242, 246, 0.85);
-            --gray-text: #86868b;
-            --section-padding: 60px 20px;
+            --background: #ffffff;
+            --text: #252525;
+            --secondary-text: #666666;
+            --blue: #1a8cff;
+            --blue-hover: #0077ee;
+            --blue-dark: #0066cc;
         }
 
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-
-        *::-webkit-scrollbar {
-            display: none;
-            width: 0;
-            height: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            background-color: var(--bg-color);
-            transition: background-color 0.25s ease;
-            -ms-overflow-style: none;
-            scrollbar-width: none;
         }
 
         body {
-            font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-weight: 300;
-            line-height: 1.5;
-            -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
-            transition: background-color 0.25s ease;
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-
-        html::-webkit-scrollbar,
-        body::-webkit-scrollbar {
-            display: none;
-            width: 0;
-            height: 0;
-        }
-
-        body.dark-theme,
-        html.dark-theme {
-            background-color: #000000;
-            color: #ffffff;
-        }
-
-        p {
-            font-weight: 300;
-        }
-
-        /* NAVIGATION BAR */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            height: 56px;
-            background-color: var(--glass-bg);
-            backdrop-filter: saturate(180%) blur(20px);
-            -webkit-backdrop-filter: saturate(180%) blur(20px);
-            z-index: 9999;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            transition: background-color 0.25s ease, border-color 0.25s ease;
-        }
-
-        nav.dark-nav {
-            background-color: rgba(20, 22, 28, 0.88);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        nav.dark-nav .nav-logo-btn img {
-            filter: invert(0);
-            opacity: 0.95;
-        }
-
-        nav.dark-nav .nav-links a {
-            color: #a1a1a6;
-        }
-
-        nav.dark-nav .nav-links a:hover {
-            color: #ffffff;
-        }
-
-        .nav-content {
-            max-width: 980px;
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 20px;
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-logo-btn {
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-logo-btn img {
-            height: 28px;
-            width: auto;
-            filter: invert(1);
-            opacity: 0.9;
-            transition: opacity 0.2s;
-        }
-
-        .nav-logo-btn:hover img {
-            opacity: 1;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: #424245;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 400;
-            margin-left: 24px;
-            transition: color 0.3s ease;
-            background: none;
-            border: none;
-            font-family: inherit;
-            cursor: pointer;
-            padding: 0;
-        }
-
-        .nav-links a:hover {
-            color: #000;
-        }
-
-        /* SPA ROUTING CONFIGURATION */
-        .view-container {
-            display: none;
-        }
-
-        .view-container.active {
-            display: block;
-            animation: fadeIn 0.25s ease-out forwards;
-        }
-
-        /* HERO INTRODUCTION (FULL SECTION BANNER) */
-        .hero {
-            width: 100%;
-            max-width: 100%;
             margin: 0;
-            padding-top: 56px;
-            box-sizing: border-box;
-            background-color: #5c8fc2;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: none;
-            height: clamp(160px, 14vw + 60px, 340px);
-        }
-
-        .hero-banner-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center center;
-            display: block;
-            border-radius: 0;
-            border: none;
-            box-shadow: none;
-            margin: 0;
-            padding: 0;
-            pointer-events: none;
-            user-select: none;
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-
-        .btn-group {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-top: 20px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 9px 24px;
-            border-radius: 9999px;
-            font-size: 15px;
-            font-weight: 400;
-            text-decoration: none;
-            cursor: pointer;
-            font-family: inherit;
-            line-height: 1.4;
-            transition: none;
-        }
-
-        .btn-dark {
-            background-color: #1d1d1f;
-            color: #ffffff;
-            border: 1.5px solid #1d1d1f;
-            transition: none;
-        }
-
-        .btn-dark:hover {
-            background-color: #333336;
-            border-color: #333336;
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            color: #1d1d1f;
-            border: 1.5px solid #1d1d1f;
-            transition: none;
-        }
-
-        .btn-outline:hover {
-            background-color: #1d1d1f;
-            color: #ffffff;
-            border-color: #1d1d1f;
-        }
-
-        .cta-button {
-            background-color: #1d1d1f;
-            color: #ffffff;
-            padding: 10px 24px;
-            border-radius: 9999px;
-            border: 1.5px solid #1d1d1f;
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: 400;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            cursor: pointer;
-            line-height: 1.4;
-            transition: none;
-        }
-
-        .cta-button svg {
-            display: inline-block;
-            vertical-align: middle;
-            flex-shrink: 0;
-        }
-
-        .cta-button:hover {
-            background-color: #333336;
-            border-color: #333336;
-        }
-
-        /* SECTION LAYOUT STRUCTURES */
-        .product-section {
-            padding: var(--section-padding);
-            text-align: left;
-            scroll-margin-top: 70px;
-        }
-
-        .product-container {
-            max-width: 980px;
-            margin: 0 auto;
-            text-align: left;
-        }
-
-        .app-icon {
-            max-width: 140px;
-            height: auto;
-            margin-bottom: 20px;
-            display: block;
-            margin-left: 0;
-            margin-right: auto;
-            border: none;
-        }
-
-        .app-icon.rounded {
-            border-radius: 22.5%;
-            box-shadow: none;
-            border: none;
-        }
-
-        /* Specific Scaling for Coachbuddy Home Page Icon */
-        .home-app-icon {
-            max-width: 150px;
-        }
-
-        .falcon-art {
-            max-width: 340px;
-            width: 100%;
-            height: auto;
-            border-radius: 16px;
-            box-shadow: none;
-            border: none;
-            margin-bottom: 20px;
-            display: block;
-            margin-left: 0;
-            margin-right: auto;
-        }
-
-        /* Scaled Up Falcon 3 Home Page Icon */
-        .home-falcon-art {
-            max-width: 380px;
-        }
-
-        .product-title {
-            font-size: 40px;
-            font-weight: 700;
-            letter-spacing: -0.015em;
-            margin-bottom: 10px;
-            color: var(--text-color);
-        }
-
-        .product-desc {
-            font-size: 19px;
-            color: var(--gray-text);
-            max-width: 720px;
-            margin: 0 0 22px 0;
-            line-height: 1.48;
-            font-weight: 300;
-        }
-
-        .link-arrow {
-            color: #1d1d1f;
-            text-decoration: none;
-            font-size: 17px;
-            font-weight: 400;
-            margin-right: 22px;
-        }
-
-        .link-arrow:hover {
-            text-decoration: underline;
-        }
-
-        /* HOME SECTIONS (CLEAN, MINIMAL, NO GLOW, NO BORDERS) */
-        #coachbuddy-preview-sec,
-        #newsroom-preview-sec {
-            background: #ffffff;
-            border: none;
-        }
-
-        /* FALCON 3 DARK GRADIENT (FADES INTO PITCH BLACK) */
-        #falcon-preview-sec {
-            background: linear-gradient(180deg, #222226 0%, #000000 100%);
-            border: none;
-        }
-
-        #falcon-preview-sec .product-title {
-            color: #ffffff;
-        }
-
-        #falcon-preview-sec .product-desc {
-            color: #a1a1a6;
-        }
-
-        #falcon-preview-sec .falcon-art {
-            border: none;
-        }
-
-        /* WHOLE FALCON PAGE DARK GRADIENT TO PITCH BLACK */
-        #falcon-view {
-            background: linear-gradient(180deg, #222226 0%, #000000 500px, #000000 100%);
-            background-color: #000000;
-            color: #ffffff;
             min-height: 100vh;
-        }
-
-        #falcon-view .product-title {
-            color: #ffffff;
-        }
-
-        #falcon-view .product-desc {
-            color: #a1a1a6;
-        }
-
-        #falcon-view .falcon-art {
-            border: none;
-        }
-
-        #falcon-view .falcon-text-col {
-            background: #141416;
-            border: none;
-        }
-
-        #falcon-view .falcon-text-col h3 {
-            color: #ffffff;
-        }
-
-        #falcon-view .falcon-text-col p {
-            color: #a1a1a6;
-        }
-
-        #falcon-view .wide-card {
-            background: #141416;
-            border: none;
-        }
-
-        #falcon-view .wide-card h3 {
-            color: #ffffff;
-        }
-
-        #falcon-view .wide-card p {
-            color: #a1a1a6;
-        }
-
-        #falcon-view footer {
-            background-color: #1c1c20;
-            border-top: 1px solid #2c2c30;
-            color: #d2d2d7;
-        }
-
-        #falcon-view footer a {
-            color: #a1a1a6;
-        }
-
-        #falcon-view footer a:hover {
-            color: #ffffff;
-        }
-
-        /* WHOLE NEWSROOM PAGE DARK GRADIENT TO PITCH BLACK */
-        #newsroom-view {
-            background: linear-gradient(180deg, #222226 0%, #000000 500px, #000000 100%);
-            background-color: #000000;
-            color: #ffffff;
-            min-height: 100vh;
-        }
-
-        #newsroom-view .hero {
-            background-color: transparent;
-        }
-
-        #newsroom-view .product-title {
-            color: #ffffff;
-        }
-
-        #newsroom-view .product-desc {
-            color: #a1a1a6;
-        }
-
-        #newsroom-view .newsroom-card {
-            background: #141416;
-            border: 1px solid #242428;
-        }
-
-        #newsroom-view .newsroom-card:hover {
-            border-color: #38383e;
-        }
-
-        #newsroom-view .newsroom-card h2 {
-            color: #ffffff;
-        }
-
-        #newsroom-view .news-date {
-            color: #86868b;
-        }
-
-        #newsroom-view .news-category {
-            color: #a1a1a6;
-        }
-
-        #newsroom-view .detailed-article h1 {
-            color: #ffffff;
-        }
-
-        #newsroom-view .detailed-article p {
-            color: #d2d2d7;
-        }
-
-        #newsroom-view .detailed-article h3 {
-            color: #ffffff;
-        }
-
-        #newsroom-view .detailed-article hr {
-            border-top: 1px solid #242428 !important;
-        }
-
-        #newsroom-view footer {
-            background-color: #1c1c20;
-            border-top: 1px solid #2c2c30;
-            color: #d2d2d7;
-        }
-
-        #newsroom-view footer a {
-            color: #a1a1a6;
-        }
-
-        #newsroom-view footer a:hover {
-            color: #ffffff;
-        }
-
-        /* INVERTED BUTTONS FOR DARK BACKGROUNDS (NO FADE, INSTANT SWITCH) */
-        #falcon-preview-sec .btn-dark,
-        #falcon-view .btn-dark,
-        #newsroom-view .btn-dark,
-        .dark-card .btn-dark,
-        #falcon-preview-sec .cta-button,
-        #falcon-view .cta-button,
-        #newsroom-view .cta-button,
-        .dark-card .cta-button {
-            background-color: #ffffff;
-            color: #1d1d1f;
-            border-color: #ffffff;
-            transition: none;
-        }
-
-        #falcon-preview-sec .btn-dark:hover,
-        #falcon-view .btn-dark:hover,
-        #newsroom-view .btn-dark:hover,
-        .dark-card .btn-dark:hover,
-        #falcon-preview-sec .cta-button:hover,
-        #falcon-view .cta-button:hover,
-        #newsroom-view .cta-button:hover,
-        .dark-card .cta-button:hover {
-            background-color: #e5e5ea;
-            border-color: #e5e5ea;
-        }
-
-        #falcon-preview-sec .btn-outline,
-        #falcon-view .btn-outline,
-        #newsroom-view .btn-outline,
-        .dark-card .btn-outline {
-            background-color: transparent;
-            color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.85);
-            transition: none;
-        }
-
-        #falcon-preview-sec .btn-outline:hover,
-        #falcon-view .btn-outline:hover,
-        #newsroom-view .btn-outline:hover,
-        .dark-card .btn-outline:hover {
-            background-color: #ffffff;
-            color: #1d1d1f;
-            border-color: #ffffff;
-        }
-
-        /* FLEXIBLE COMPONENT COLUMNS */
-        .falcon-row {
-            display: flex;
-            align-items: flex-start;
-            justify-content: flex-start;
-            gap: 40px;
-            max-width: 980px;
-            margin: 40px 0;
-            text-align: left;
-        }
-
-        .falcon-image-col {
-            flex: 1;
-            min-width: 0;
-            aspect-ratio: 1 / 1;
-        }
-
-        .falcon-text-col {
-            flex: 1.2;
-            min-width: 0;
-            background: #f5f5f7;
-            padding: 35px;
-            border-radius: 12px;
             display: flex;
             flex-direction: column;
-            justify-content: center;
+            background: var(--background);
+            color: var(--text);
+            font-family: "Source Sans Pro", "Segoe UI", sans-serif;
+            -webkit-font-smoothing: antialiased;
         }
 
-        .falcon-page-img {
-            width: 100%;
-            height: 100%;
-            aspect-ratio: 1 / 1;
-            object-fit: cover;
-            border-radius: 12px;
-            display: block;
+        a:focus-visible {
+            outline: 3px solid var(--blue-dark);
+            outline-offset: 3px;
         }
 
-        .falcon-text-col h3 {
-            font-size: 24px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: var(--text-color);
-        }
+        /* Navigation */
 
-        .falcon-text-col p {
-            font-size: 16px;
-            color: var(--gray-text);
-            line-height: 1.5;
-            font-weight: 300;
-        }
-
-        .falcon-wide-row {
-            max-width: 980px;
-            margin: 40px 0;
-            text-align: left;
-        }
-
-        .wide-card {
-            background: #f5f5f7;
-            padding: 32px;
-            border-radius: 16px;
-            text-align: left;
-        }
-
-        .wide-card h3 {
-            font-size: 24px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: var(--text-color);
-        }
-
-        .wide-card p {
-            font-size: 16px;
-            color: var(--gray-text);
-            line-height: 1.5;
-            max-width: 750px;
-            font-weight: 300;
-        }
-
-        /* COACHBUDDY ALIGNED HORIZONTAL ROW */
-        .example-row {
+        .top-bar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            height: 64px;
             display: flex;
-            flex-direction: row;
-            align-items: flex-start;
-            gap: 40px;
-            margin: 30px 0;
-            text-align: left;
-            width: 100%;
-            padding: 35px;
-            border-radius: 20px;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
         }
 
-        .example-row.standard-card {
-            background: transparent;
-            border: none;
+        .top-bar-inner,
+        .container {
+            width: min(1100px, calc(100% - 40px));
+            margin: 0 auto;
         }
 
-        /* Uniform Screenshot Columns */
-        .example-img-col {
-            width: 280px;
-            flex: 0 0 280px;
+        .top-bar-inner {
+            display: flex;
+            align-items: center;
         }
 
-        .example-img {
-            width: 100%;
-            height: auto;
-            border-radius: 16px;
-            display: block;
-        }
-
-        .example-text-col {
-            flex: 1;
-            min-width: 0;
-        }
-
-        /* Upscaled Example Description Text */
-        .example-text-col h3 {
-            font-size: 26px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: var(--text-color);
-        }
-
-        .example-text-col p {
-            font-size: 18px;
-            line-height: 1.6;
-            color: var(--gray-text);
-            font-weight: 300;
-        }
-
-        /* AI AREA STYLE (PITCH BLACK WITH AN AURORAL GLOW WAVE AT THE BOTTOM - STATIC ON HOVER) */
-        .example-row.dark-card {
-            background-color: #000000;
-            background-image:
-                radial-gradient(ellipse 60% 50% at 20% 100%, rgba(249, 154, 63, 0.5) 0%, rgba(249, 154, 63, 0) 100%),
-                radial-gradient(ellipse 55% 55% at 45% 100%, rgba(251, 82, 141, 0.5) 0%, rgba(251, 82, 141, 0) 100%),
-                radial-gradient(ellipse 55% 55% at 70% 100%, rgba(175, 157, 247, 0.5) 0%, rgba(175, 157, 247, 0) 100%),
-                radial-gradient(ellipse 60% 50% at 90% 100%, rgba(90, 177, 251, 0.55) 0%, rgba(90, 177, 251, 0) 100%);
-            border: 1.5px solid #2d2d2f;
-            border-radius: 20px;
-            color: #ffffff;
-        }
-
-        .example-row.dark-card .example-text-col h3 {
-            color: #ffffff;
-        }
-
-        .example-row.dark-card .example-text-col p {
-            color: #e5e5ea;
-        }
-
-        /* NEWSROOM & INTERACTIVE EDITORIALS (TILES) */
-        .newsroom-card {
-            background: #ffffff;
-            border: 1px solid #e5e5ea;
-            border-radius: 18px;
-            padding: 26px 28px;
-            margin-bottom: 24px;
-            cursor: pointer;
-            text-align: left;
-            display: inline-block;
-            width: 100%;
-            max-width: 440px;
-            text-decoration: none;
-            color: inherit;
-            transition: border-color 0.15s ease;
-        }
-
-        .newsroom-card:hover {
-            border-color: #86868b;
-        }
-
-        .news-category {
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.05em;
-            color: var(--accent-color);
-            text-transform: uppercase;
-            display: block;
-            margin-bottom: 8px;
-        }
-
-        .newsroom-card h2 {
-            font-size: 26px;
-            font-weight: 700;
-            line-height: 1.2;
-            margin-bottom: 8px;
-            color: var(--text-color);
-        }
-
-        .news-date {
-            font-size: 13px;
-            color: var(--gray-text);
-            margin-bottom: 16px;
-            font-weight: 300;
-        }
-
-        .news-excerpt {
-            font-size: 16px;
-            color: #424245;
-            line-height: 1.5;
-            margin-bottom: 16px;
-            font-weight: 300;
-        }
-
-        .news-read-more {
-            font-size: 15px;
-            font-weight: 500;
-            color: #1d1d1f;
-        }
-
-        .back-link {
-            background: none;
-            border: none;
-            color: #1d1d1f;
-            font-size: 15px;
-            font-weight: 400;
-            cursor: pointer;
-            padding: 0;
-            margin-bottom: 30px;
-            font-family: inherit;
+        .company-logo {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            transition: none;
         }
 
-        .back-link svg {
-            display: inline-block;
-            vertical-align: middle;
+        .company-logo img {
+            display: block;
+            width: auto;
+            height: 28px;
+            filter: invert(1);
         }
 
-        .back-link:hover {
-            opacity: 0.7;
-            text-decoration: none;
+        /* Hero */
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 60px 0;
         }
 
-        .detailed-article {
-            text-align: left;
+        .logo {
+            display: block;
+            width: auto;
+            height: 84px;
+            margin-bottom: 24px;
+            filter: invert(1);
         }
 
-        .detailed-article h1 {
-            font-size: 38px;
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(38px, 5vw, 58px);
+            font-weight: 700;
             line-height: 1.15;
-            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            margin: 0 0 28px;
+            color: var(--secondary-text);
+            font-size: clamp(19px, 2.2vw, 22px);
+            line-height: 1.5;
+        }
+
+        .button {
+            display: inline-flex;
+            min-height: 46px;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 26px;
+            border: 0;
+            border-radius: 4px;
+            background: var(--blue);
+            color: #ffffff;
+            font: inherit;
+            font-size: 16px;
             font-weight: 700;
-            color: var(--text-color);
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.15s ease;
         }
 
-        .detailed-article p {
-            font-size: 17px;
-            line-height: 1.65;
-            color: #333336;
-            margin-bottom: 20px;
-            font-weight: 300;
+        .button:hover {
+            background: var(--blue-hover);
         }
 
-        .detailed-article h3 {
-            font-size: 24px;
-            margin: 30px 0 10px 0;
-            font-weight: 700;
-        }
+        /* Footer */
 
-        .detailed-article img {
-            width: 100%;
-            max-width: 600px;
-            border-radius: 12px;
-            margin: 24px 0;
-            box-shadow: none;
-            border: none;
-        }
-
-        /* FOOTER BRANDING & LINKS */
         footer {
-            background-color: #1c1c20;
-            padding: 40px 20px;
-            font-size: 12px;
-            color: #d2d2d7;
-            text-align: left;
-            border-top: 1px solid #2c2c30;
-            font-weight: 300;
+            padding: 28px 0;
+            background: #eeeeee;
+            color: var(--secondary-text);
+            font-size: 14px;
         }
 
         .footer-content {
-            max-width: 980px;
-            margin: 0 auto;
-            font-weight: 300;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 16px;
         }
 
         .footer-content p {
-            margin-bottom: 4px;
-            font-weight: 300;
-            color: #d2d2d7;
+            margin: 0;
         }
 
-        .footer-links a {
-            color: #a1a1a6;
-            text-decoration: none;
-            transition: color 0.2s ease;
-            font-weight: 300;
-        }
-
-        .footer-links a:hover {
-            color: #ffffff;
-            text-decoration: underline;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
+        @media (max-width: 700px) {
+            .top-bar-inner,
+            .container {
+                width: min(100% - 32px, 1100px);
             }
 
-            to {
-                opacity: 1;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .hero {
-                padding-top: 56px;
-                height: clamp(200px, 45vw + 40px, 260px);
-            }
-
-            .hero-banner-img {
-                border-radius: 0;
-            }
-
-            .product-title {
-                font-size: 32px;
-            }
-
-            .nav-links {
-                display: none;
-            }
-
-            .falcon-row,
-            .example-row {
-                flex-direction: column;
-                gap: 24px;
-                margin: 30px auto;
-                padding: 20px;
-            }
-
-            .example-row.standard-card {
-                padding-left: 20px;
-            }
-
-            .falcon-image-col {
-                aspect-ratio: 1 / 1;
-                width: 100%;
-            }
-
-            .example-img-col {
-                width: 100%;
-                max-width: 280px;
-            }
-
-            .falcon-text-col,
-            .example-text-col {
-                width: 100%;
-                padding: 0;
-                background: transparent;
-            }
-
-            .example-row.dark-card .example-text-col {
-                padding: 16px 0 0 0;
-            }
-
-            .newsroom-card {
-                padding: 20px;
+            .logo {
+                height: 68px;
             }
         }
     </style>
 </head>
 
 <body>
-
-    <nav aria-label="Main Navigation">
-        <div class="nav-content">
-            <div class="nav-left">
-                <button class="nav-logo-btn" aria-label="Go home" onclick="window.location.hash = '#top'">
-                    <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh.png" alt="Guahh Company Logo">
-                </button>
-            </div>
-            <div class="nav-links">
-                <a href="#top">Guahh</a>
-                <a href="#coachbuddy-details">Coachbuddy</a>
-                <a href="#falcon-details">Falcon</a>
-                <a href="#newsroom" onclick="closeArticle()">Newsroom</a>
-            </div>
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <a href="https://guahh.net/" class="company-logo" aria-label="Guahh home">
+                <img
+                    src="https://raw.githubusercontent.com/guahhinc/guahh/main/guahh.png"
+                    alt="Guahh">
+            </a>
         </div>
-    </nav>
+    </header>
 
-    <!-- HOME VIEW (MAIN PORTAL) -->
-    <div id="home-view" class="view-container active">
-        <main>
-            <section class="hero" id="top">
-                <h1 class="sr-only">Guahh - Australian Sports Technology Company</h1>
-                <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/guahhsitetopbanner.png" alt="Guahh"
-                    class="hero-banner-img">
-            </section>
+    <main>
+        <div class="container">
+            <img
+                src="https://raw.githubusercontent.com/guahhinc/guahh/main/DuckNetLogo.png"
+                alt="DuckNet"
+                class="logo">
 
-            <!-- Coachbuddy Home Section -->
-            <section id="coachbuddy-preview-sec" class="product-section">
-                <div class="product-container">
-                    <img src="https://raw.githubusercontent.com/guahhinc/coachbuddy/main/Icon-iOS-Default-1024x1024%401x.png"
-                        alt="Coachbuddy AI Sports Coaching App Icon" class="app-icon rounded home-app-icon">
-                    <h2 class="product-title">Coachbuddy</h2>
-                    <p class="product-desc">An advanced coaching tool made to help with game day coaching, managing
-                        player times, receiving context-aware AI substitution suggestions, and gathering helpful player
-                        data.</p>
-                    <div class="btn-group">
-                        <a href="#coachbuddy-details" class="btn btn-dark">Learn more</a>
-                        <a href="https://coachbuddy.guahh.net" class="btn btn-outline" target="_blank"
-                            rel="noopener">Open Site</a>
-                    </div>
-                </div>
-            </section>
+            <h1>Unleashing Play</h1>
+            <p class="subtitle">The ultimate gaming and creation platform. PC only for now</p>
 
-            <!-- FALCON Home Section -->
-            <section id="falcon-preview-sec" class="product-section">
-                <div class="product-container">
-                    <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/FALCON_Art.png"
-                        alt="FALCON3 Cover Art" class="falcon-art home-falcon-art">
-                    <h2 class="product-title">FALCON3</h2>
-                    <p class="product-desc">An advanced computer vision AI model designed to track sports objects,
-                        player numbers, tactical angles, and shot trajectories in real time.</p>
-                    <div class="btn-group">
-                        <a href="#falcon-details" class="btn btn-dark">Learn more</a>
-                    </div>
-                </div>
-            </section>
+            <a href="https://ducknet.guahh.net" class="button">
+                Visit DuckNet
+            </a>
+        </div>
+    </main>
 
-            <!-- Newsroom Feature Home Section -->
-            <section id="newsroom-preview-sec" class="product-section">
-                <div class="product-container">
-                    <h2 class="product-title">Newsroom</h2>
-                    <p class="product-desc">Read detailed development logs, architectural notes, and research press
-                        releases from our team.</p>
-
-                    <div class="newsroom-card"
-                        onclick="window.location.hash = '#newsroom'; openArticle('welcome-to-guahh');">
-                        <span class="news-category">ANNOUNCEMENT</span>
-                        <h2>Welcome to the new Guahh</h2>
-                        <p class="news-date">June 30, 2026</p>
-                        <div style="margin-top: 18px;">
-                            <span class="btn btn-dark">Read</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <div class="footer-content">
-                <p>
-                    Copyright © 2026 Guahh. All rights reserved.
-                    <span class="footer-links" style="margin-left: 12px;">
-                        <a href="https://guahh.net/termsofservice.html">Terms of Service</a>
-                        <span style="margin: 0 8px; color: #d2d2d7;">•</span>
-                        <a href="https://guahh.net/privacypolicy.html">Privacy Policy</a>
-                    </span>
-                </p>
-                <p>Designed in Australia</p>
-            </div>
-        </footer>
-    </div>
-
-
-    <!-- DEDICATED COACHBUDDY VIEW -->
-    <div id="coachbuddy-view" class="view-container">
-        <main>
-            <section class="product-section" style="padding-top: 100px;">
-                <div class="product-container">
-                    <img src="https://raw.githubusercontent.com/guahhinc/coachbuddy/main/Icon-iOS-Default-1024x1024%401x.png"
-                        alt="Coachbuddy AI Sports Coaching App Icon" class="app-icon rounded" style="max-width: 100px;">
-                    <h1 class="product-title">Coachbuddy</h1>
-                    <p class="product-desc" style="max-width: 750px;">
-                        An advanced coaching tool made to help with game day coaching, managing player times, receiving
-                        context-aware AI substitution suggestions, and gathering helpful player data.
-                    </p>
-
-                    <div style="margin-bottom: 50px;">
-                        <a href="https://coachbuddy.guahh.net" class="cta-button" target="_blank" rel="noopener">Explore
-                            Coachbuddy App</a>
-                    </div>
-
-                    <!-- Layout Divider -->
-                    <div
-                        style="border-top: 1px solid #e5e5ea; margin-top: 40px; margin-bottom: 10px; max-width: 980px;">
-                    </div>
-
-                    <!-- Interface Examples (Lined up horizontally with matching column paddings) -->
-
-                    <!-- Example 1: Normal Coachbuddy (Standard aligned card) -->
-                    <div class="example-row standard-card">
-                        <div class="example-img-col">
-                            <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/normalbuddyexample.png"
-                                alt="Standard Coachbuddy Roster and Tracking Manager" class="example-img">
-                        </div>
-                        <div class="example-text-col">
-                            <h3>Dynamic Player Rotations & Controls</h3>
-                            <p>
-                                Substitute players, track times and get sub suggestions with a sleek and simple
-                                interface built for fast paced play. Effortlessly log data, track exact player times,
-                                points and more.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Example 2: AI Coachbuddy (Dark card aligning perfectly with upper image) -->
-                    <div class="example-row dark-card">
-                        <div class="example-img-col">
-                            <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/aibuddyexample.png"
-                                alt="AI Coachbuddy Contextual Assistant Dashboard" class="example-img">
-                        </div>
-                        <div class="example-text-col">
-                            <h3>Guahh AI Integration</h3>
-                            <p>
-                                Coachbuddy integrates Guahh AI to serve as a context-aware assistant on the court side.
-                                Get suggested substitution rotations, player insights and more.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div style="margin-top: 50px; margin-bottom: 20px;">
-                        <a href="#top" class="cta-button">
-                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 12H5M12 19l-7-7 7-7" />
-                            </svg>
-                            <span>Back to Home</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <div class="footer-content">
-                <p>
-                    Copyright © 2026 Guahh. All rights reserved.
-                    <span class="footer-links" style="margin-left: 12px;">
-                        <a href="https://guahh.net/termsofservice.html">Terms of Service</a>
-                        <span style="margin: 0 8px; color: #d2d2d7;">•</span>
-                        <a href="https://guahh.net/privacypolicy.html">Privacy Policy</a>
-                    </span>
-                </p>
-                <p>Designed in Australia</p>
-            </div>
-        </footer>
-    </div>
-
-
-    <!-- DEDICATED FALCON VIEW -->
-    <div id="falcon-view" class="view-container">
-        <main>
-            <section class="product-section" style="padding-top: 100px;">
-                <div class="product-container">
-                    <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/FALCON_Art.png"
-                        alt="FALCON3 Cover Art" class="falcon-art" style="max-width: 480px; margin-bottom: 30px;">
-                    <h1 class="product-title">FALCON3 Computer Vision AI</h1>
-                    <p class="product-desc" style="max-width: 750px;">
-                        FALCON3 is a proprietary sports-oriented computer vision framework built by Guahh. By processing
-                        raw visual coordinate streams, FALCON3 interprets live athletic events instantly, outputting
-                        spatial reports directly to the Coachbuddy analytical backend.
-                    </p>
-
-                    <!-- Row 1: Image Left, Sports Object Tracking Right -->
-                    <div class="falcon-row">
-                        <div class="falcon-image-col">
-                            <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/labels.jpg"
-                                alt="FALCON Classification Mapping Labels" class="falcon-page-img">
-                        </div>
-                        <div class="falcon-text-col">
-                            <h3>Sports Object Tracking</h3>
-                            <p>Registers court boundaries, ball pathways, and equipment vectors dynamically with
-                                sub-pixel coordinate accuracy, logging continuous speeds and flight trajectories.</p>
-                        </div>
-                    </div>
-
-                    <!-- Row 2: Shot & Velocity Analytics Left, Image Right -->
-                    <div class="falcon-row">
-                        <div class="falcon-text-col">
-                            <h3>Shot & Velocity Analytics</h3>
-                            <p>Analyzes release structures, delivering micro-measurements regarding launch velocity,
-                                elevation angles, and point-of-origin success metrics.</p>
-                        </div>
-                        <div class="falcon-image-col">
-                            <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/train_batch2.jpg"
-                                alt="FALCON AI Batch Training Data Set" class="falcon-page-img">
-                        </div>
-                    </div>
-
-                    <!-- Row 3: Wide Number Tracking Card -->
-                    <div class="falcon-wide-row">
-                        <div class="wide-card">
-                            <h3>Localized Jersey Number Recognition</h3>
-                            <p>Combines high-speed optical character recognition (OCR) with continuous frame-matching to
-                                identify and register active player identities by jersey numbers, preventing
-                                identification loss during play congestion.</p>
-                        </div>
-                    </div>
-
-                    <div style="margin-top: 50px; margin-bottom: 20px;">
-                        <a href="#top" class="cta-button">
-                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 12H5M12 19l-7-7 7-7" />
-                            </svg>
-                            <span>Back to Home</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <div class="footer-content">
-                <p>
-                    Copyright © 2026 Guahh. All rights reserved.
-                    <span class="footer-links" style="margin-left: 12px;">
-                        <a href="https://guahh.net/termsofservice.html">Terms of Service</a>
-                        <span style="margin: 0 8px; color: #d2d2d7;">•</span>
-                        <a href="https://guahh.net/privacypolicy.html">Privacy Policy</a>
-                    </span>
-                </p>
-                <p>Designed in Australia</p>
-            </div>
-        </footer>
-    </div>
-
-
-    <!-- DEDICATED NEWSROOM VIEW -->
-    <div id="newsroom-view" class="view-container">
-        <main>
-            <section class="hero">
-                <img src="https://raw.githubusercontent.com/guahhinc/guahh/main/newsroombanner.png" alt="Guahh Newsroom"
-                    class="hero-banner-img">
-            </section>
-            <section class="product-section">
-                <div class="product-container">
-
-                    <!-- Article List Layout -->
-                    <div id="newsroom-list">
-                        <h1 class="product-title">Newsroom</h1>
-                        <p class="product-desc" style="max-width: 750px; margin-bottom: 40px;">
-                            Official press releases, technology updates, and research from the Guahh team.
-                        </p>
-
-                        <!-- Clickable Article Card -->
-                        <div class="newsroom-card" onclick="openArticle('welcome-to-guahh')">
-                            <span class="news-category">ANNOUNCEMENT</span>
-                            <h2>Welcome to the new Guahh</h2>
-                            <p class="news-date">June 30, 2026</p>
-                            <div style="margin-top: 18px;">
-                                <span class="btn btn-dark">Read</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Article Detail Reading Layout (Controlled via JS) -->
-                    <div id="newsroom-article-detail" style="display: none;">
-                        <div style="margin-bottom: 35px;">
-                            <button class="cta-button" onclick="closeArticle()">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
-                                    aria-hidden="true">
-                                    <path d="M19 12H5M12 19l-7-7 7-7" />
-                                </svg>
-                                <span>Back to Newsroom</span>
-                            </button>
-                        </div>
-                        <div id="article-content-area">
-                            <!-- Injected dynamically by JavaScript -->
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <div class="footer-content">
-                <p>
-                    Copyright © 2026 Guahh. All rights reserved.
-                    <span class="footer-links" style="margin-left: 12px;">
-                        <a href="https://guahh.net/termsofservice.html">Terms of Service</a>
-                        <span style="margin: 0 8px; color: #d2d2d7;">•</span>
-                        <a href="https://guahh.net/privacypolicy.html">Privacy Policy</a>
-                    </span>
-                </p>
-                <p>Designed in Australia</p>
-            </div>
-        </footer>
-    </div>
-
-
-    <!-- JAVASCRIPT: SPA ROUTER & INTERACTIVE NEWSROOM -->
-    <script>
-        // CLIENT-SIDE ARTICLE DATABASE
-        const articlesData = {
-            'welcome-to-guahh': {
-                category: 'ANNOUNCEMENT',
-                title: 'Welcome to the new Guahh',
-                date: 'June 30, 2026',
-                content: `
-                    <p>We are excited to announce the revamped and all new Guahh is here, we have remade our architecture, restructured our team, released new products and now reimagined our main website. We have transitioned to a sport technology focus to bring together the two things we love at Guahh while bringing our cutting edge stability and design into these new industries.</p>
-                    <p>Join us for what's to come and we cant wait for the new Guahh to fully complete so we can build better sports technology products and advancements for all.</p>
-                `
-            }
-        };
-
-        function openArticle(articleId) {
-            const article = articlesData[articleId];
-            if (!article) return;
-
-            const contentArea = document.getElementById('article-content-area');
-            contentArea.innerHTML = `
-                <div class="detailed-article">
-                    <span class="news-category">${article.category}</span>
-                    <h1>${article.title}</h1>
-                    <p class="news-date">${article.date}</p>
-                    <hr style="border: 0; border-top: 1px solid #28282b; margin-bottom: 30px;">
-                    <div class="article-body">
-                        ${article.content}
-                    </div>
-                </div>
-            `;
-
-            document.getElementById('newsroom-list').style.display = 'none';
-            document.getElementById('newsroom-article-detail').style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'instant' });
-        }
-
-        function closeArticle() {
-            const detailView = document.getElementById('newsroom-article-detail');
-            const listView = document.getElementById('newsroom-list');
-            if (detailView && listView) {
-                detailView.style.display = 'none';
-                listView.style.display = 'block';
-            }
-            window.scrollTo({ top: 0, behavior: 'instant' });
-        }
-
-        // SPA ROUTING LOGIC
-        document.addEventListener('DOMContentLoaded', () => {
-            const homeView = document.getElementById('home-view');
-            const falconView = document.getElementById('falcon-view');
-            const coachbuddyView = document.getElementById('coachbuddy-view');
-            const newsroomView = document.getElementById('newsroom-view');
-            const nav = document.querySelector('nav');
-
-            const views = [homeView, falconView, coachbuddyView, newsroomView];
-
-            function updateNavTheme(isDark) {
-                if (isDark) {
-                    nav.classList.add('dark-nav');
-                } else {
-                    nav.classList.remove('dark-nav');
-                }
-            }
-
-            function updatePageTheme(isDark) {
-                updateNavTheme(isDark);
-                if (isDark) {
-                    document.body.classList.add('dark-theme');
-                    document.documentElement.classList.add('dark-theme');
-                } else {
-                    document.body.classList.remove('dark-theme');
-                    document.documentElement.classList.remove('dark-theme');
-                }
-            }
-
-            function handleRouting() {
-                const hash = window.location.hash;
-                const isDark = (hash === '#falcon-details' || hash === '#newsroom');
-
-                // Synchronously apply theme so underlying canvas never defaults to white on dark pages
-                updatePageTheme(isDark);
-
-                // Reset and hide all views
-                views.forEach(view => {
-                    view.classList.remove('active');
-                    view.style.display = 'none';
-                });
-
-                if (hash === '#falcon-details') {
-                    falconView.style.display = 'block';
-                    void falconView.offsetWidth;
-                    falconView.classList.add('active');
-                    window.scrollTo({ top: 0, behavior: 'instant' });
-                } else if (hash === '#coachbuddy-details') {
-                    coachbuddyView.style.display = 'block';
-                    void coachbuddyView.offsetWidth;
-                    coachbuddyView.classList.add('active');
-                    window.scrollTo({ top: 0, behavior: 'instant' });
-                } else if (hash === '#newsroom') {
-                    newsroomView.style.display = 'block';
-                    void newsroomView.offsetWidth;
-                    newsroomView.classList.add('active');
-                    closeArticle(); // Default to article index list
-                    window.scrollTo({ top: 0, behavior: 'instant' });
-                } else {
-                    // Home/Landing View default fallback
-                    homeView.style.display = 'block';
-                    void homeView.offsetWidth;
-                    homeView.classList.add('active');
-
-                    // Smooth anchor handling
-                    if (hash === '#top' || hash === '') {
-                        window.scrollTo({ top: 0, behavior: 'instant' });
-                    } else if (hash) {
-                        const targetElement = document.querySelector(hash);
-                        if (targetElement) {
-                            setTimeout(() => {
-                                targetElement.scrollIntoView({ behavior: 'smooth' });
-                            }, 50);
-                        }
-                    }
-                }
-            }
-
-            // Also tint top bar dark when scrolling past the dark FALCON3 section on home
-            window.addEventListener('scroll', () => {
-                const hash = window.location.hash;
-                if (hash === '' || hash === '#top' || hash.startsWith('#coachbuddy') || hash.startsWith('#falcon-preview') || hash.startsWith('#newsroom-preview')) {
-                    const falconSec = document.getElementById('falcon-preview-sec');
-                    if (falconSec) {
-                        const rect = falconSec.getBoundingClientRect();
-                        if (rect.top <= 56 && rect.bottom >= 56) {
-                            updateNavTheme(true);
-                        } else {
-                            updateNavTheme(false);
-                        }
-                    }
-                }
-            }, { passive: true });
-
-            window.addEventListener('hashchange', handleRouting);
-            handleRouting(); // Initial routing logic execution on load
-        });
-    </script>
+    <footer>
+        <div class="container footer-content">
+            <p>Copyright © 2026 Guahh. All rights reserved.</p>
+            <p>Designed in Australia</p>
+        </div>
+    </footer>
 </body>
 
 </html>
